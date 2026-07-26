@@ -1,0 +1,6 @@
+{
+  "name": "NexaRider AI",
+  "description": "Advanced Global AI-Powered Ride Sharing Platform with dynamic pricing, smart matching, real-time tracking & driver analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

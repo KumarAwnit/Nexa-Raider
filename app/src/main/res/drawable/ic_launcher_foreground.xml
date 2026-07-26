@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer AI Glowing Pulse Ring -->
+    <path
+        android:pathData="M54,22 A32,32 0 1,1 53.9,22 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF00F0FF"
+        android:fillColor="#00000000" />
+        
+    <!-- Glowing Accent Arc -->
+    <path
+        android:pathData="M30,54 A24,24 0 0,1 78,54"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FF7B2CBF"
+        android:fillColor="#00000000" />
+
+    <!-- Futuristic Vehicle Silhouette Emblem -->
+    <path
+        android:fillColor="#FF00F0FF"
+        android:pathData="M54,34 L68,46 L64,66 L54,74 L44,66 L40,46 Z" />
+        
+    <path
+        android:fillColor="#FF0A0F1D"
+        android:pathData="M54,40 L62,48 L59,60 L54,64 L49,60 L46,48 Z" />
+
+    <!-- Center AI Core Dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,50 A4,4 0 1,1 53.9,50 Z" />
+</vector>
